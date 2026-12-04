@@ -25,26 +25,14 @@ TZOFFSETTO:-0500
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:City Lead Town Hall - Buildathon Briefing
-DTSTART:20261204T010000Z
-DTEND:20261204T013000Z
-DTSTAMP:20261203T061320Z
-UID:evt-MR4CCOu8mUMtqGc@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/0s5smqhc\n\nHo
- sted by Annie Liao
-LOCATION:https://luma.com/event/evt-MR4CCOu8mUMtqGc
-ORGANIZER;CN="Annie Liao":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ITCHATHON - Solve actual problems | Sponsored by Base44
 DTSTART:20261205T180000Z
 DTEND:20261206T020000Z
-DTSTAMP:20261203T061320Z
+DTSTAMP:20261204T073040Z
 UID:evt-5to1fXB42y1Ddgo@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/p2cjmz2s\n\nAd
  dress:\nEuropean Startup Embassy\nSan Francisco\, CA\nUnited States\n\nHos
- ted by Adam Svec & 3 others
+ ted by Adam Svec & 4 others
 GEO:37.7819145;-122.39486069999998
 LOCATION:European Startup Embassy\, 461 Bryant St\, San Francisco\, CA 941
  07\, USA
@@ -55,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Doodle\, Demo & Decompress
 DTSTART:20261206T000000Z
 DTEND:20261206T040000Z
-DTSTAMP:20261203T061320Z
+DTSTAMP:20261204T073040Z
 UID:evt-PjiAXyDpdCRlYfp@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/m2pwnkbu\n\nAd
  dress:\n1547 Lakeside Dr\nOakland\, CA\nUnited States\n\nHosted by Sky Cam
@@ -70,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:WorkBuddy Hands-on Workshop @ ESSEC: You Say\, Buddy Does
 DTSTART:20261208T100000Z
 DTEND:20261208T130000Z
-DTSTAMP:20261203T061320Z
+DTSTAMP:20261204T073040Z
 UID:evt-B1NUSYLkimArhSl@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/2mkbcdkn\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Ellen Cheng & 4 ot
@@ -80,25 +68,24 @@ ORGANIZER;CN="Ellen Cheng":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Grok Bot Meetup Padova
-DTSTART:20261203T180000Z
-DTEND:20261203T210000Z
-DTSTAMP:20261203T061321Z
-UID:evt-P8cK02KksKykP5e@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-h4xj
- \n\nAddress:\nazzurrodigitale\nPadova\, Italy\n\nHosted by Victor Motrical
- a & Raffaele Pelizza
-GEO:45.4096798;11.9105185
-LOCATION:azzurrodigitale\, Via della Croce Rossa\, 42\, 35129 Padova PD\, 
- Italy
-ORGANIZER;CN="Victor Motricala":MAILTO:calendar-invite@lu.ma
+SUMMARY:Grok Bot Meetup 那覇
+DTSTART:20261204T100000Z
+DTEND:20261204T120000Z
+DTSTAMP:20261204T073041Z
+UID:evt-1nf8CM2tUISXiAX@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/f43souz2\n\nAd
+ dress:\nCBcloud 沖縄本店（沖縄県那覇市天久905 琉球新報天
+ 久ビル3階）\n\nHosted by 伊波幹夫
+LOCATION:CBcloud 沖縄本店（沖縄県那覇市天久905 琉球新報
+ 天久ビル3階）
+ORGANIZER;CN=伊波幹夫:MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Grok Bot Limassol Meetup
 DTSTART:20261204T160000Z
 DTEND:20261204T190000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-DH1HlINKHTW15Eo@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/mlhas1mn\n\nAd
  dress:\nPanagioti Tsangari 30\nGermasogeia\, Lemesos\nCyprus\n\nHosted by 
@@ -112,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Boston Hackathon
 DTSTART:20261205T130000Z
 DTEND:20261205T230000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-xq4hUsoPQ2bb6A0@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-afy3
  \n\nAddress:\n114 Western Ave\nEnlaye Office\nBoston\, MA\nUnited States\n
@@ -123,10 +110,26 @@ ORGANIZER;CN="Roger Hunt":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Grok Bot DC: Build AI Agents For Your Startup/Business
+DTSTART:20261205T160000Z
+DTEND:20261205T210000Z
+DTSTAMP:20261204T073041Z
+UID:evt-nRsxqPRemBXErqV@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/jylrjjgz\n\nAd
+ dress:\nUnstuck Labs\nUnstuck Labs Office\, 3100 Clarendon Blvd\, Suite #8
+ 00\, 8th floor\nArlington\, VA\nUnited States\n\nHosted by Joanna Gough & 
+ 5 others
+GEO:38.886741199999996;-77.0950622
+LOCATION:Unstuck Labs\, 3100 Clarendon Blvd 800\, 8th floor\, Arlington\, 
+ VA 22201\, USA
+ORGANIZER;CN="Joanna Gough":MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Grok Bot Timișoara Meetup
 DTSTART:20261207T163000Z
 DTEND:20261207T200000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-07mkzifMHewMqEk@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-a9kj
  \n\nAddress:\nFABER\nTimișoara\, Romania\n\nHosted by Vlad Temian & Bianc
@@ -137,10 +140,10 @@ ORGANIZER;CN="Vlad Temian":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cursor Meetup Helsinki
+SUMMARY:Grok Build Meetup Helsinki
 DTSTART:20261208T143000Z
 DTEND:20261208T163000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-CbQs2zPr6f7hfP3@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/799tj4as\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Mari Luukkainen & 
@@ -154,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Cursor Prague Hackathon: Build Something Merry
 DTSTART:20261209T090000Z
 DTEND:20261209T190000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-ImkzLQd6hboPMZS@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexsi-il7n
  \n\nAddress:\nIP Fabric\nHlavní město Praha\, Czechia\n\nHosted by Ivo K
@@ -170,7 +173,7 @@ SUMMARY:Grok Bot Build Night Bolzano: il tuo assistente AI\, sul tuo porta
  tile
 DTSTART:20261209T173000Z
 DTEND:20261209T203000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-bZvTe3HDVDRrMgn@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexsai-bolz
  ano-build-night\n\nAddress:\nDRIN\nBolzano\, Italy\n\nHosted by Bogdan Nis
@@ -184,7 +187,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Build Night Luxembourg
 DTSTART:20261209T173000Z
 DTEND:20261209T193000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-YdDmrBNuCSQr0ky@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/fqda2grd\n\nAd
  dress:\nPaladium - Le Labyrinthe\nEnter through the main entrance and foll
@@ -199,7 +202,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Meetup Medellín
 DTSTART:20261209T230000Z
 DTEND:20261210T020000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-wzkmWdqowaLy9bk@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-vuyl
  \n\nAddress:\nCheck event page for more details.\n\nHosted by Hender Ramir
@@ -212,14 +215,13 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Meetup Tirana
 DTSTART:20261210T170000Z
 DTEND:20261210T183000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-m000QIJZVNGAwTp@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/iobamzva\n\nAd
- dress:\nLibraria Tirana Times\nTiranë\, Albania\n\nHosted by Dorian Kane
- \, Dhimiter Gero & Data and AI Tirana Meetup
-GEO:41.3208202;19.8128825
-LOCATION:Libraria Tirana Times\, 8RC7+85C\, Rruga Andon Zako Çajupi\, Tir
- anë\, Albania
+ dress:\nOborri\nTiranë\, Albania\n\nHosted by Dorian Kane\, Dhimiter Gero
+  & Data and AI Tirana Meetup
+GEO:41.3276856;19.806427799999998
+LOCATION:Oborri\, Rruga Naim Frashëri\, Tiranë\, Albania
 ORGANIZER;CN="Dorian Kane":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
@@ -227,7 +229,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Build Night Málaga
 DTSTART:20261210T173000Z
 DTEND:20261210T203000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-0PmsBslqZle9ilh@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/bot-mlg-2\n\nA
  ddress:\nCheck event page for more details.\n\nHosted by Damián Verde Vil
@@ -241,7 +243,7 @@ BEGIN:VEVENT
 SUMMARY:MCP Workshop & Builder Day — Cursor Philly × C.O.D.E.
 DTSTART:20261211T150000Z
 DTEND:20261211T230000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-V0Wa0WGBdB0GoTb@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-csvq
  \n\nAddress:\nPennovation Center\nPennovation Center\, 3401 Grays Ferry Av
@@ -253,10 +255,24 @@ ORGANIZER;CN="Luma Event":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Grok Bot Madrid Workshop #2
+DTSTART:20261214T160000Z
+DTEND:20261214T170000Z
+DTSTAMP:20261204T073041Z
+UID:evt-3DggT41JsO3AJvK@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/grokbotmadrid3
+ \n\nAddress:\nCheck event page for more details.\n\nHosted by Felipe Basur
+ to
+GEO:40.4374147961865;-3.706800663232027
+LOCATION:https://luma.com/event/evt-3DggT41JsO3AJvK
+ORGANIZER;CN="Felipe Basurto":MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Grok Bot Bilbao #2
 DTSTART:20261214T163000Z
 DTEND:20261214T203000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-JYf2vPhJX5dcZBY@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-euska
  di-2\n\nAddress:\nLa Perrera Espazioa\nBilbao\, Spain\n\nHosted by Xuban C
@@ -271,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:Cursor x Grok Bot Community Meetup Berlin
 DTSTART:20261214T170000Z
 DTEND:20261214T203000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-HCeKjXkHNzK12Tc@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/4ola3o3m\n\nAd
  dress:\nAntler\nBerlin\, Germany\n\nHosted by Kaan L Caglar & 3 others
@@ -284,7 +300,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot for Sales and GTM: Atlanta Demo Night
 DTSTART:20261214T230000Z
 DTEND:20261215T010000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-GKHsE0GqnKDSaWt@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/jjj1oey3\n\nAd
  dress:\nTech North Atlanta\nAlpharetta\, GA\nUnited States\n\nHosted by Ra
@@ -296,10 +312,24 @@ ORGANIZER;CN="Raj Poloju":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Grok Bot Build Day Seattle
+DTSTART:20261215T013000Z
+DTEND:20261215T043000Z
+DTSTAMP:20261204T073041Z
+UID:evt-oaMt1euyyNOAfXd@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-ck7n
+ \n\nAddress:\nBellevue City Hall\nRoom 1E-108\nBellevue\, WA\nUnited State
+ s\n\nHosted by shrey shah
+GEO:47.6144639;-122.1929722
+LOCATION:Bellevue City Hall\, 450 110th Ave NE\, Bellevue\, WA 98004\, USA
+ORGANIZER;CN="shrey shah":MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cafe Bot London
 DTSTART:20261215T100000Z
 DTEND:20261215T170000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-iddtCM4W6EINvdu@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/cafebotlondon
  \n\nAddress:\nCheck event page for more details.\n\nHosted by Ben Lang
@@ -312,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Build Night Thessaloniki
 DTSTART:20261216T160000Z
 DTEND:20261216T200000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-vzQgo1ubVTTLRJY@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexsi-thess
  -4\n\nAddress:\nfromScratch Studio\nThessaloniki\, Greece\n\nHosted by Dim
@@ -327,7 +357,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Meetup Chattanooga
 DTSTART:20261216T230000Z
 DTEND:20261217T010000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-ZZ6Rfg2evW5W2Ya@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/xoi05vfx\n\nAd
  dress:\nThe Enterprise Center\nChattanooga\, TN\nUnited States\n\nHosted b
@@ -342,7 +372,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Victoria Growth & Product Meetup
 DTSTART:20261217T010000Z
 DTEND:20261217T040000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-inkxqjGy3S6tHto@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-ytna
  \n\nAddress:\nCheck event page for more details.\n\nHosted by Alhwyn Geonz
@@ -355,7 +385,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Workshop Tallinn
 DTSTART:20261217T153000Z
 DTEND:20261217T200000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-nRr6eAiLNUhqUyQ@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ra2ay9wq\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Manuel Zimmermann
@@ -368,7 +398,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Meetup Bratislava
 DTSTART:20261217T160000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-sEfNnzvLiu7seE9@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-3wsj
  \n\nAddress:\nLime studio\nBratislava II\, Slovakia\n\nHosted by David Str
@@ -382,7 +412,7 @@ BEGIN:VEVENT
 SUMMARY:Cursor Meetup Philadelphia — December
 DTSTART:20261217T230000Z
 DTEND:20261218T013000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-U4LmvynJh58rf1b@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/cursor-8wr8\n
  \nAddress:\nIndy Hall Clubhouse at 709 N 2nd St\nIndy Hall Clubhouse at 70
@@ -398,7 +428,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Build Hackathon Vienna
 DTSTART:20261218T090000Z
 DTEND:20261218T200000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-8yd8vfqsfeaXhvB@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-vienn
  a\n\nAddress:\nCheck event page for more details.\n\nHosted by Muhlis Olca
@@ -412,7 +442,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Meetup Douala X Kratos Pay
 DTSTART:20261219T083000Z
 DTEND:20261219T150000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-sIyp9HePEVa8Syc@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-b7hw
  \n\nAddress:\nAmphithéâtre de Polytech Douala\, Douala\, Cameroun\n\nHos
@@ -425,7 +455,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Meetup Guatemala
 DTSTART:20261219T150000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-MCqZ6hmHrb9u28G@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-97mt
  \n\nAddress:\nCheck event page for more details.\n\nHosted by diego r\, Di
@@ -435,10 +465,50 @@ ORGANIZER;CN="diego r":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Grok Bot Meetup Ningbo ｜宁波场
+DTSTART:20261220T060000Z
+DTEND:20261220T093000Z
+DTSTAMP:20261204T073041Z
+UID:evt-57mIHJLNAFDTY10@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/SpaceXAI-Ningb
+ o-20261220\n\nAddress:\n宁波市鄞州区甬江软件园 C3 电竞演艺
+ 馆\n\nHosted by 曹铁柱 & 韭二 李
+LOCATION:宁波市鄞州区甬江软件园 C3 电竞演艺馆
+ORGANIZER;CN=曹铁柱:MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grok Bot Meetup Indiana
+DTSTART:20261221T230000Z
+DTEND:20261222T010000Z
+DTSTAMP:20261204T073041Z
+UID:evt-Ev7aTm3beqyGSwD@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/zzl1hkau\n\nAd
+ dress:\nCheck event page for more details.\n\nHosted by Jacob Thifault
+GEO:40.04871659017984;-86.02451942611643
+LOCATION:https://luma.com/event/evt-Ev7aTm3beqyGSwD
+ORGANIZER;CN="Jacob Thifault":MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Grok Bot Meetup 那覇②
+DTSTART:20261223T100000Z
+DTEND:20261223T120000Z
+DTSTAMP:20261204T073041Z
+UID:evt-t1yK4hnANkdQ8YW@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/6nownzfs\n\nAd
+ dress:\nCBcloud 沖縄本店（沖縄県那覇市天久905 琉球新報天
+ 久ビル3階）\n\nHosted by 伊波幹夫
+LOCATION:CBcloud 沖縄本店（沖縄県那覇市天久905 琉球新報
+ 天久ビル3階）
+ORGANIZER;CN=伊波幹夫:MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Grok Build Hackathon Dallas
 DTSTART:20270109T150000Z
 DTEND:20270109T230000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-MryIK6MCeCMzyft@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/spacexai-4piy
  \n\nAddress:\nKiln\nDallas\, TX\nUnited States\n\nHosted by Pradipta Shres
@@ -452,7 +522,7 @@ BEGIN:VEVENT
 SUMMARY:Grok Bot Munich Kickoff
 DTSTART:20270119T170000Z
 DTEND:20270119T200000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-2wkl6mfF2XcMpnz@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/hypvajoh\n\nAd
  dress:\ncodecentric AG\nMünchen\, Germany\n\nHosted by laila Deeb & Eyad 
@@ -464,10 +534,10 @@ ORGANIZER;CN="laila Deeb":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Cursor x Build Days Frankfurt - Jan. 29
+SUMMARY:Grok Build x Build Days Frankfurt - Jan. 29
 DTSTART:20270129T110000Z
 DTEND:20270129T183000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073041Z
 UID:evt-xG1CTP95y1MT7HW@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/cursor-frankfu
  rt-jan-29\n\nAddress:\nFrankfurt am Main\, venue to be announced\n\nHosted
@@ -480,7 +550,7 @@ BEGIN:VEVENT
 SUMMARY:Agentic Finance Hack
 DTSTART:20261205T143000Z
 DTEND:20261206T003000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073042Z
 UID:evt-HZXV6VpV4YNN7bb@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/financehack\n
  \nAddress:\nCheck event page for more details.\n\nHosted by tokens& & 5 ot
@@ -494,7 +564,7 @@ BEGIN:VEVENT
 SUMMARY:Gemini 4: Meet the team
 DTSTART:20261211T020000Z
 DTEND:20261211T050000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073042Z
 UID:calev-UfFN01LTPZnZoXx@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/deepmind
 GEO:37.7749295;-122.41941550000001
@@ -508,7 +578,7 @@ BEGIN:VEVENT
 SUMMARY:Physical AI Hack
 DTSTART:20270116T173000Z
 DTEND:20270117T033000Z
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073042Z
 UID:evt-nAlzxD5P2vwy4rf@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/physicalhack\n
  \nAddress:\nCheck event page for more details.\n\nHosted by tokens&\, Ales
@@ -522,7 +592,7 @@ BEGIN:VEVENT
 SUMMARY:AI Engineer Europe
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261203T061321Z
+DTSTAMP:20261204T073042Z
 UID:calev-8gpTmuQWQ1BjZFu@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/deepmind
 GEO:51.507104899999995;0.0305361
@@ -534,7 +604,7 @@ BEGIN:VEVENT
 SUMMARY:Boston OpenClaw Meetup [December 2026]
 DTSTART:20261209T230000Z
 DTEND:20261210T010000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073043Z
 UID:evt-aM0jH2827FJ2hCj@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/hgmu9ivc\n\nAd
  dress:\n101 Arch St\nDowntown Boston Alliance\nBoston\, MA\nUnited States
@@ -548,7 +618,7 @@ BEGIN:VEVENT
 SUMMARY:OpenClaw Seattle - Monthly
 DTSTART:20261215T020000Z
 DTEND:20261215T040000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073043Z
 UID:evt-erh5zc31mUMASha@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/20zi6j2i\n\nAd
  dress:\nSeaboard Building Condos\nSeattle\, Washington\nUnited States\n\nH
@@ -563,7 +633,7 @@ BEGIN:VEVENT
 SUMMARY:🦞 Monthly OpenClaw Meetup @ Nesta | FIDU
 DTSTART:20270108T120000Z
 DTEND:20270108T140000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073043Z
 UID:evt-O9B62a0QYk5PCHc@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aikpugnf\n\nAd
  dress:\nNesta\nLondon\, United Kingdom\n\nHosted by First International Da
@@ -577,7 +647,7 @@ BEGIN:VEVENT
 SUMMARY:OpenClaw Seattle - Monthly
 DTSTART:20270112T020000Z
 DTEND:20270112T040000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073043Z
 UID:evt-NWbzBzFWilRssBF@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nvomb3a9\n\nAd
  dress:\nSeaboard Building Condos\nSeattle\, Washington\nUnited States\n\nH
@@ -592,7 +662,7 @@ BEGIN:VEVENT
 SUMMARY:OpenClaw Seattle - Monthly
 DTSTART:20270216T020000Z
 DTEND:20270216T040000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073043Z
 UID:evt-RjFhlj3T2XSK3R5@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ss38gvs1\n\nAd
  dress:\nSeaboard Building Condos\nSeattle\, Washington\nUnited States\n\nH
@@ -607,7 +677,7 @@ BEGIN:VEVENT
 SUMMARY:OpenClaw Seattle - Monthly
 DTSTART:20270316T010000Z
 DTEND:20270316T030000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073043Z
 UID:evt-HIfYGk39GSISOZA@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/cepiubx7\n\nAd
  dress:\nSeaboard Building Condos\nSeattle\, Washington\nUnited States\n\nH
@@ -622,7 +692,7 @@ BEGIN:VEVENT
 SUMMARY:raid 11: talks on research\, ai\, and design
 DTSTART:20261217T233000Z
 DTEND:20261218T020000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073043Z
 UID:evt-NxAgR2beWyGHq0o@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/0dl9vahk\n\nAd
  dress:\nNew York\nNew York\, NY\nUnited States\n\nHosted by Zach Krall
@@ -632,93 +702,11 @@ ORGANIZER;CN="Zach Krall":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Building a Startup 101 (w/ The AI Collective)
-DTSTART:20261203T120000Z
-DTEND:20261203T133000Z
-DTSTAMP:20261203T061322Z
-UID:evt-vq68NeVmLEQdg6R@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/aic-la-12-3\n
- \nHosted by The AI Collective & 3 others
-LOCATION:https://luma.com/event/evt-vq68NeVmLEQdg6R
-ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Town Hall Experience
-DTSTART:20261203T133000Z
-DTEND:20261203T150000Z
-DTSTAMP:20261203T061322Z
-UID:evt-L3b7Lsdtl67nysV@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/the-townhall-e
- xperience\n\nAddress:\nCheck event page for more details.\n\nHosted by The
-  AI Collective\, Jermiah Jerome & Victoria Michaux
-LOCATION:https://luma.com/event/evt-L3b7Lsdtl67nysV
-ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:OpenAI Technical Practitioner Training (Lawrence\, KS)
-DTSTART:20261203T150000Z
-DTEND:20261203T180000Z
-DTSTAMP:20261203T061322Z
-UID:evt-yuLGSGL2d6lwrQx@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/OpenAITraining
- \n\nAddress:\n2033 Becker Dr\nLawrence\, KS\nUnited States\n\nHosted by Th
- e AI Collective\, Ted Kihm & Daniel Green
-GEO:38.9479618;-95.26804179999999
-LOCATION:2033 Becker Dr\, Lawrence\, KS 66047\, USA
-ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AI on the Software Development Life Cycle | The AI Collective × A
- msterdam JUG
-DTSTART:20261203T170000Z
-DTEND:20261203T200000Z
-DTSTAMP:20261203T061322Z
-UID:evt-KJWiTl4FjvpRPrx@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/aic-ne-12-3\n
- \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
- ive & 5 others
-GEO:52.33805727285615;4.877798871410329
-LOCATION:https://luma.com/event/evt-KJWiTl4FjvpRPrx
-ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The AI Collective Podcast with AJ & Catherine: Thursday\, Dec 3
-DTSTART:20261203T170000Z
-DTEND:20261203T183000Z
-DTSTAMP:20261203T061322Z
-UID:evt-wv9xZpw50iCWaU0@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/genai-6mz7\n\n
- Address:\nCheck event page for more details.\n\nHosted by The AI Collectiv
- e\, AJ Green & Catherine McMillan
-LOCATION:https://luma.com/event/evt-wv9xZpw50iCWaU0
-ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:From AI Ideas to Impact: Stories\, Growth & a Year-End Celebration
-  (w/ The AI Collective)
-DTSTART:20261204T020000Z
-DTEND:20261204T043000Z
-DTSTAMP:20261203T061322Z
-UID:evt-UamvCUgoBxsxGnG@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/aic-tr-12-3\n
- \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
- ive & 5 others
-GEO:37.769089229895364;-121.9576844779481
-LOCATION:https://luma.com/event/evt-UamvCUgoBxsxGnG
-ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Beyond AI Readiness: Architecting the Intelligent Enterprise (w/ T
  he AI Collective)
 DTSTART:20261204T090000Z
 DTEND:20261204T100000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-pBKW8j8QhoYmrfT@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-sw-ai-read
  y-2\n\nHosted by The AI Collective\, Neelima Misra & Data & AI Stockholm
@@ -730,7 +718,7 @@ BEGIN:VEVENT
 SUMMARY:The AI Collective Podcast with AJ & Catherine: Friday\, Dec 4
 DTSTART:20261204T170000Z
 DTEND:20261204T183000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-xYKL07Bh8Lk4OkE@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/genai-5nj1\n\n
  Address:\nCheck event page for more details.\n\nHosted by The AI Collectiv
@@ -743,7 +731,7 @@ BEGIN:VEVENT
 SUMMARY:Founder Fridays: The AI Collective x Unstuck Labs
 DTSTART:20261204T183000Z
 DTEND:20261204T203000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-pwHswfovhvkhKSq@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-dc-12-4\n
  \nAddress:\nUnstuck Labs\nCome and meet us on 8th floor!\nArlington\, VA\n
@@ -759,7 +747,7 @@ SUMMARY:LAUNCH WKND feat. Lovable and Vernon & Friends (w/ The AI Collecti
  ve)
 DTSTART:20261205T160000Z
 DTEND:20261205T220000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-1LLMwxCDrIrKCVW@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-ch-12-5\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -773,7 +761,7 @@ BEGIN:VEVENT
 SUMMARY:Lunch with a Side of AI (w/ AI Collective NZ)
 DTSTART:20261207T230000Z
 DTEND:20261208T000000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-vjP1GzbAMNW01HM@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-nz-12-1\n
  \nHosted by The AI Collective & Nadia Ellis
@@ -786,7 +774,7 @@ SUMMARY:Vision AI - How crowded spaces are powered by VAELLA (and they are
   hiring!)
 DTSTART:20261208T150000Z
 DTEND:20261208T170000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-cApGwNzoQ8GPWBv@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-fi-12-8\n
  \nAddress:\nMaria 01\nEvent space\, 2nd floor\, Building 1 (Main building)
@@ -800,7 +788,7 @@ BEGIN:VEVENT
 SUMMARY:Prompt and Connect
 DTSTART:20261208T223000Z
 DTEND:20261209T010000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-tiBEvByuvoFy2F6@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-at-12-8\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -814,7 +802,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Mixer (w/ The AI Collective)
 DTSTART:20261208T223000Z
 DTEND:20261209T010000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-ZjUCp4rBJKMaMCh@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-toledo-hol
  iday-mixer\n\nAddress:\nMaumee Bay Brew Pub Warehouse\nToledo\, OH\nUnited
@@ -829,7 +817,7 @@ BEGIN:VEVENT
 SUMMARY:AI Hype vs Reality and Governance (w/ The AI Collective)
 DTSTART:20261209T230000Z
 DTEND:20261210T013000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-WY03XtuTbBHPZnI@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-in-12-9\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -843,7 +831,7 @@ BEGIN:VEVENT
 SUMMARY:AI Dinner Club - The AI Collective SLC Edition ✨
 DTSTART:20261210T010000Z
 DTEND:20261210T033000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-YIuQpAteQiRVdF8@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-sl-12-9\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -857,7 +845,7 @@ BEGIN:VEVENT
 SUMMARY:AI x Bio Pitch Contest
 DTSTART:20261210T013000Z
 DTEND:20261210T043000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-XZBnIOBETuVqeJT@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/dec9thaixbiopi
  tch\n\nAddress:\nAWS Builder Loft\nSan Francisco\, CA\nUnited States\n\nHo
@@ -872,7 +860,7 @@ BEGIN:VEVENT
 SUMMARY:The 2027 AI Playbook - Tangible Business Outcomes
 DTSTART:20261210T143000Z
 DTEND:20261210T163000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-TYBEtdbx1pVSVkH@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/1bhgtplz\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Marion - La Creme 
@@ -888,7 +876,7 @@ SUMMARY:Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collecti
  ve
 DTSTART:20261210T150000Z
 DTEND:20261210T173000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-aXqiwI7XPpl8XAE@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/0kss1ddq\n\nAd
  dress:\nShippan Landing\, 262 Harbor Dr 1st Floor\, Stamford\, CT 06902\n
@@ -901,7 +889,7 @@ BEGIN:VEVENT
 SUMMARY:From AI Hype to Actual Impact (w/ The AI Collective)
 DTSTART:20261210T190000Z
 DTEND:20261210T200000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-w5kL9z7mEreKiYc@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-gl-12\n\nH
  osted by The AI Collective\, Adelina Martiniuc & Adelina Martiniuc
@@ -913,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:Stripe Community: Year-end celebration
 DTSTART:20261211T230000Z
 DTEND:20261212T040000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-oFYaxT4ikPV3fcB@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/stripe-communi
  ty\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI Col
@@ -927,14 +915,14 @@ BEGIN:VEVENT
 SUMMARY:Poker Night for B2B Founders
 DTSTART:20261212T023000Z
 DTEND:20261212T060000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-FPjL0rPiXXii3Zy@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/b2b-founders-p
- oker\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI C
- ollective & 6 others
+ oker\n\nAddress:\nCheck event page for more details.\n\nHosted by Melody Y
+ ang & 6 others
 GEO:37.787881932563444;-122.39027597126874
 LOCATION:https://luma.com/event/evt-FPjL0rPiXXii3Zy
-ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
+ORGANIZER;CN="Melody Yang":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -942,7 +930,7 @@ SUMMARY:AI Roundtable #30: What Actually Worked: The Most Useful AI Use Ca
  ses of 2026 (w/ The AI Collective Kansas City & Voyage Consulting Group)
 DTSTART:20261214T180000Z
 DTEND:20261214T190000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-gTbeprq8kAXNmCx@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-kc-roundta
  ble30\n\nHosted by The AI Collective & 4 others
@@ -954,7 +942,7 @@ BEGIN:VEVENT
 SUMMARY:Grounds for Discussion
 DTSTART:20261215T123000Z
 DTEND:20261215T140000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-0B4CqtfE3iUtXDu@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-at-12-15\n
  \nAddress:\nHendershot's\nAthens\, GA\nUnited States\n\nHosted by The AI C
@@ -969,7 +957,7 @@ SUMMARY:AI Governance as an enabler for value realisation (w/ The AI Colle
  ctive)
 DTSTART:20261216T160000Z
 DTEND:20261216T190000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-86BB8YzePsq9wlr@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-sw-12-16\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -983,7 +971,7 @@ BEGIN:VEVENT
 SUMMARY:Building with AI - December 16 (w/ The AI Collective)
 DTSTART:20261216T230000Z
 DTEND:20261217T013000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-qoIEsEUNt5yKjpw@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-st-12-16\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -996,7 +984,7 @@ BEGIN:VEVENT
 SUMMARY:Demo Night (w/ The AI Collective)
 DTSTART:20261216T230000Z
 DTEND:20261217T010000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-Hz3sCWjbSSzHgBg@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-ha-12-24\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -1010,7 +998,7 @@ BEGIN:VEVENT
 SUMMARY:AI and Audit: Prospects\, Risks and What Comes Next
 DTSTART:20261217T150000Z
 DTEND:20261217T173000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-4yxFFf4TJnKZMeD@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aiaudit\n\nHos
  ted by The AI Collective & 3 others
@@ -1022,7 +1010,7 @@ BEGIN:VEVENT
 SUMMARY:Founders Holiday Mixer (w/ The AI Collective)
 DTSTART:20261222T230000Z
 DTEND:20261223T013000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-ogKzPlFw5EEQxpU@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-ny-12-22\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -1036,7 +1024,7 @@ BEGIN:VEVENT
 SUMMARY:NYC Pitch Night (w/ The AI Collective)
 DTSTART:20270113T220000Z
 DTEND:20270114T020000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-EQg3ApxBf4g5FJM@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-ny-12-02\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -1050,7 +1038,7 @@ SUMMARY:Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collecti
  ve
 DTSTART:20270114T150000Z
 DTEND:20270114T173000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-tBPlwHKcTWCUIK7@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/q3gotfpy\n\nAd
  dress:\nShippan Landing\, 262 Harbor Dr 1st Floor\, Stamford\, CT 06902\n
@@ -1064,7 +1052,7 @@ SUMMARY:Who Gets Included? A Community Conversation on AI and Disability (
  w/ The AI Collective)
 DTSTART:20270116T210000Z
 DTEND:20270116T233000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-5KEJeBsN7VNqxpi@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-at-1-16\n
  \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
@@ -1074,11 +1062,24 @@ ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AI and Education (w/ The AI Collective)
+DTSTART:20270120T230000Z
+DTEND:20270121T013000Z
+DTSTAMP:20261204T073044Z
+UID:evt-ar6MyZiiV5AfPun@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/aic-in-1-20\n
+ \nAddress:\nCheck event page for more details.\n\nHosted by The AI Collect
+ ive & Gervais Johnson
+LOCATION:https://luma.com/event/evt-ar6MyZiiV5AfPun
+ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AI x Philosophy Series Session 1: Being Human in the Age of Intell
  igent Machines (w/ Johns Hopkins Human Capital Development Lab)
 DTSTART:20270121T230000Z
 DTEND:20270122T013000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-vsCSljs6AkhLkWG@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-dc-1-21\n
  \nAddress:\nJohns Hopkins University Bloomberg Center\nWashington\, DC\nUn
@@ -1094,7 +1095,7 @@ SUMMARY:AI Collective x Gauntlet AI | Inside the Gauntlet (w/ The AI Colle
  ctive)
 DTSTART:20270122T000000Z
 DTEND:20270122T023000Z
-DTSTAMP:20261203T061322Z
+DTSTAMP:20261204T073044Z
 UID:evt-IEXHqrE2vl7O4Zt@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/aic-gauntlet-n
  ov10\n\nAddress:\nCheck event page for more details.\n\nHosted by The AI C
@@ -1105,24 +1106,23 @@ ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Agents of Risk: Insurance AI Build & Pitch
-DTSTART:20261203T210000Z
-DTEND:20261204T020000Z
-DTSTAMP:20261203T061323Z
-UID:evt-fK7ECAYXZuGeVVm@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/x3zis13e\n\nAd
- dress:\nFabrik DUMBO\nBrooklyn\, NY\nUnited States\n\nHosted by Christophe
- r Martinez & 11 others
-GEO:40.7040065;-73.9866792
-LOCATION:Fabrik DUMBO\, 20 Jay St Suite 218\, Brooklyn\, NY 11201\, USA
-ORGANIZER;CN="Christopher Martinez":MAILTO:calendar-invite@lu.ma
+SUMMARY:AI Barcelona Community Virtual Gathering 2027 (w/ The AI Collectiv
+ e)
+DTSTART:20270127T180000Z
+DTEND:20270127T193000Z
+DTSTAMP:20261204T073044Z
+UID:evt-GMPJKjpY1TpmEiz@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/Barcelona_Comm
+ unity_27\n\nHosted by The AI Collective & 4 others
+LOCATION:https://luma.com/event/evt-GMPJKjpY1TpmEiz
+ORGANIZER;CN="The AI Collective":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Stockholm Fixathon 2026
 DTSTART:20261204T080000Z
 DTEND:20261205T200000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:calev-MDNewtXbXJ8eU3H@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/eventstavily
 GEO:59.3327036;18.0656255
@@ -1134,7 +1134,7 @@ BEGIN:VEVENT
 SUMMARY:Austin | Claude Community × Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-dj9Vm96NJHBvpR7@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-s10y\n
  \nAddress:\nCheck event page for more details.\n\nHosted by Damon Bodine
@@ -1147,7 +1147,7 @@ BEGIN:VEVENT
 SUMMARY:Durham | Claude Community x Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-PoGgIrEnDej8h5F@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-3xkc\n
  \nHosted by Jack Z
@@ -1159,7 +1159,7 @@ BEGIN:VEVENT
 SUMMARY:Detroit | Claude Community x Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-HiVTwTcDY0mw1UY@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-detroit
  -tavily\n\nAddress:\nCheck event page for more details.\n\nHosted by Shaun
@@ -1173,7 +1173,7 @@ BEGIN:VEVENT
 SUMMARY:San Francisco | Claude Community x Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-xJxmmTLwB40R65d@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-exgt\n
  \nAddress:\nCheck event page for more details.\n\nHosted by Laurie Sartain
@@ -1186,7 +1186,7 @@ BEGIN:VEVENT
 SUMMARY:Miami | Claude Community × Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-GvLZIh7SXzpDyIy@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-0cet\n
  \nAddress:\nCheck event page for more details.\n\nHosted by Justin Elliott
@@ -1200,7 +1200,7 @@ BEGIN:VEVENT
 SUMMARY:Seattle | Claude Community x Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-Fa04I17hVUZ4XJb@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-74no\n
  \nAddress:\nCheck event page for more details.\n\nHosted by shrey shah
@@ -1210,14 +1210,15 @@ ORGANIZER;CN="shrey shah":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Chicago | Claude Community x Tavily Build Day.
+SUMMARY:Chicago | Claude Community x Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-iC9rdSDgBSyHBw9@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-zrbb\n
  \nAddress:\nCheck event page for more details.\n\nHosted by Christian Somo
  ra
+GEO:41.88147542206793;-87.62736833479813
 LOCATION:https://luma.com/event/evt-iC9rdSDgBSyHBw9
 ORGANIZER;CN="Christian Somora":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
@@ -1226,7 +1227,7 @@ BEGIN:VEVENT
 SUMMARY:Atlanta | Claude Community x Tavily Build Day
 DTSTART:20261212T170000Z
 DTEND:20261212T230000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-jb5VlonZ1ffwJOC@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-h4yu\n
  \nAddress:\nRenderATL HQ & Tech Lounge\nAtlanta\, GA\nUnited States\n\nHos
@@ -1241,7 +1242,7 @@ BEGIN:VEVENT
 SUMMARY:New York | Claude Community x Tavily
 DTSTART:20261212T180000Z
 DTEND:20261213T000000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-6VuYURffPpmQW9G@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/claude-uryj\n
  \nAddress:\nCheck event page for more details.\n\nHosted by Brandon Slickl
@@ -1254,7 +1255,7 @@ BEGIN:VEVENT
 SUMMARY:/goal-cup: The Championship of Prompting
 DTSTART:20270122T000000Z
 DTEND:20270123T010000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-CsdVnuCiSDSYdXS@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/pykrqpf1\n\nHo
  sted by Agent Community & Tavily Events
@@ -1266,7 +1267,7 @@ BEGIN:VEVENT
 SUMMARY:Telos Hacks
 DTSTART:20270417T160000Z
 DTEND:20270418T200000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073044Z
 UID:evt-33c7VvBBbnPopCP@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/qv0s1qsl\n\nAd
  dress:\nSan Francisco Bay Area\nCalifornia\, United States
@@ -1276,80 +1277,10 @@ ORGANIZER;CN="Luma Event":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Consumer tech day: pitch show & growth talk
-DTSTART:20261203T200000Z
-DTEND:20261204T000000Z
-DTSTAMP:20261203T061323Z
-UID:evt-rWW3S3aqHxkpOUC@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/evtazskf\n\nAd
- dress:\nCheck event page for more details.\n\nHosted by TRMNL4 & 6 others
-GEO:40.75490379682383;-73.97807147527153
-LOCATION:https://luma.com/event/evt-rWW3S3aqHxkpOUC
-ORGANIZER;CN=TRMNL4:MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Builders Showcase
-DTSTART:20261203T211500Z
-DTEND:20261203T221500Z
-DTSTAMP:20261203T061323Z
-UID:evt-OOk4pP27JbeeKYZ@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/v84c6szu\n\nAd
- dress:\nNYU Leslie Entrepreneurial Institute (Leslie eLab)\nNew York\, NY
- \nUnited States\n\nHosted by Sophia Xu & Julie Chung
-GEO:40.7296252;-73.9952967
-LOCATION:NYU Leslie Entrepreneurial Institute (Leslie eLab)\, 16 Washingto
- n Pl\, New York\, NY 10003\, USA
-ORGANIZER;CN="Sophia Xu":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Beyond the MVP: Deploying and Scaling Enterprise AI in BFSI
-DTSTART:20261203T223000Z
-DTEND:20261204T010000Z
-DTSTAMP:20261203T061323Z
-UID:evt-K4Wz4VmktRTrnu3@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/wh3bk73s\n\nAd
- dress:\nCheck event page for more details.\n\nHosted by Jayeeta Putatunda
- \, Women in AI USA & Kal Bowers
-GEO:40.70570321353984;-74.01468378513358
-LOCATION:https://luma.com/event/evt-K4Wz4VmktRTrnu3
-ORGANIZER;CN="Jayeeta Putatunda":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Defaults: Can AI Learn Without Humans?\, by OpenRouter
-DTSTART:20261203T223000Z
-DTEND:20261204T013000Z
-DTSTAMP:20261203T061323Z
-UID:evt-zAqj6otQBzV3xKI@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/12xc9wku\n\nAd
- dress:\nCheck event page for more details.\n\nHosted by OpenRouter
-GEO:40.74501947160206;-73.99012607482224
-LOCATION:https://luma.com/event/evt-zAqj6otQBzV3xKI
-ORGANIZER;CN=OpenRouter:MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NYC AI Demos #13: Unicorns
-DTSTART:20261203T230000Z
-DTEND:20261204T010000Z
-DTSTAMP:20261203T061323Z
-UID:evt-upKcxrRVNZXSiny@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/nyc13\n\nAddre
- ss:\nThe Refinery at Domino Offices\nBrooklyn\, NY\nUnited States\n\nHoste
- d by Kyle Bhiro\, Tech NYC & Two Trees
-GEO:40.714369999999995;-73.9670785
-LOCATION:The Refinery at Domino Offices\, 300 Kent Ave\, Brooklyn\, NY 112
- 49\, USA
-ORGANIZER;CN="Kyle Bhiro":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Health Frontier NYC Hackathon 🗽
 DTSTART:20261204T200000Z
 DTEND:20261205T203000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-4sOZ8Fmq6MTkZU3@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/6bwgvqrc\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Healthcare AI Guy 
@@ -1364,7 +1295,7 @@ SUMMARY:Deepline GTM + AI Lightning Talks NYC - Speakers from Ramp\, Rippl
  ing\, Profound\, Sequen\, Cognition\, OneGTM\, Dust on Outcome Engineering
 DTSTART:20261207T230000Z
 DTEND:20261208T014500Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-NTlocfVi0YkgSPN@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/tnz8kiaa\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Jai Toor & Christi
@@ -1378,7 +1309,7 @@ BEGIN:VEVENT
 SUMMARY:Anthropic + TikTok + Zapier IRL Event
 DTSTART:20261208T190000Z
 DTEND:20261208T223000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-bHNjqe8cDDpjBDb@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/lg3fgzkf\n\nAd
  dress:\n151 W 42nd St\nNew York\, NY\nUnited States\n\nHosted by Lindsey L
@@ -1392,7 +1323,7 @@ BEGIN:VEVENT
 SUMMARY:Twilio Assemble NYC: An AI Escape Room
 DTSTART:20261208T220000Z
 DTEND:20261209T020000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-JejlDQOelMWKRoc@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/xrgbe8p6\n\nAd
  dress:\n74Wythe\nBrooklyn\, NY\nUnited States\n\nHosted by Twilio & 5 othe
@@ -1406,7 +1337,7 @@ BEGIN:VEVENT
 SUMMARY:From Pilot to Patient: Deploying AI Agents in Healthcare
 DTSTART:20261208T223000Z
 DTEND:20261209T020000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-RsOnbozKeJrSmoC@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/5v1cdywh\n\nAd
  dress:\nCivic Hall\nNew York\, NY\nUnited States\n\nHosted by Christopher 
@@ -1420,7 +1351,7 @@ BEGIN:VEVENT
 SUMMARY:Atlassian for Startups Demo Night — New York City
 DTSTART:20261208T223000Z
 DTEND:20261209T010000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-KkjlUEkGqCy8g0u@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/cqpnjuta\n\nAd
  dress:\n888 Broadway\nAtlassian New York City office — Floor 4.\nNew Yor
@@ -1434,7 +1365,7 @@ BEGIN:VEVENT
 SUMMARY:Data and AI Beyond the Demo: An Executive Roundtable & Dinner
 DTSTART:20261208T233000Z
 DTEND:20261209T023000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-WuAufTrjRFLLI2E@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/dyuzk0e6\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by TiDB\, powered by 
@@ -1448,7 +1379,7 @@ BEGIN:VEVENT
 SUMMARY:AI Agents & Security: Tapas Night Before the AI Summit
 DTSTART:20261209T000000Z
 DTEND:20261209T023000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-4Qy6O5Bpua3ccts@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/vs9qpd0l\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Florian Nitschmann
@@ -1461,7 +1392,7 @@ BEGIN:VEVENT
 SUMMARY:Coffeehouse by Ode with Anthropic
 DTSTART:20261209T223000Z
 DTEND:20261210T003000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-Vbg4HkWoLJx4Vzu@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nabvpis9\n\nAd
  dress:\nGlasshouse Chelsea\nNew York\, NY\nUnited States\n\nHosted by Eddi
@@ -1477,7 +1408,7 @@ SUMMARY:Agents in Production NYC: A Builders' Dinner on Speed\, Control &
  Governance
 DTSTART:20261209T223000Z
 DTEND:20261210T010000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-A0BH5OzFnZxRRE8@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ciuy9flu\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Nimble Events
@@ -1490,7 +1421,7 @@ BEGIN:VEVENT
 SUMMARY:NYC Data + AI Social
 DTSTART:20261209T230000Z
 DTEND:20261210T013000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-AxpSsJQQlQdY7Xj@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyai\n\nAddres
  s:\nCheck event page for more details.\n\nHosted by David Yakobovitch
@@ -1503,7 +1434,7 @@ BEGIN:VEVENT
 SUMMARY:NYC Urban Tech - Monthy Hack Night
 DTSTART:20261209T230000Z
 DTEND:20261210T010000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-ob3RjQwDBkqzhz1@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/no5rvejm\n\nAd
  dress:\nCarmela Coffee - West Village\nNew York\, New York\nUnited States
@@ -1518,7 +1449,7 @@ BEGIN:VEVENT
 SUMMARY:After the Demo: NYC Data & AI Builders Happy Hour
 DTSTART:20261209T233000Z
 DTEND:20261210T013000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-AGDbuMJVavPUiji@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/8yn991bq\n\nAd
  dress:\nThe Bronx Brewery & Hudson Yards Kitchen\nNew York\, NY\nUnited St
@@ -1533,7 +1464,7 @@ BEGIN:VEVENT
 SUMMARY:Design Engineering Night: Agentic Commerce
 DTSTART:20261209T233000Z
 DTEND:20261210T023000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-TsUCeNh96NWXgdB@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/x0r9xhus\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Katie Donham (Koah
@@ -1548,7 +1479,7 @@ SUMMARY:Claude for Security Leaders: Cyber Executive Workshop with Tenex |
   New York City
 DTSTART:20261210T133000Z
 DTEND:20261210T153000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-m4Kz5KsliDpNYCz@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/tenex-cyber-ex
  ec-workshop-nyc-dec\n\nAddress:\nCheck event page for more details.\n\nHos
@@ -1562,7 +1493,7 @@ BEGIN:VEVENT
 SUMMARY:dev/ai/nyc
 DTSTART:20261210T223000Z
 DTEND:20261211T010000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-bt1ZUpvqdCo5i5l@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/xnwkdjz5\n\nAd
  dress:\n166 Crosby St 11th floor\nNew York\, NY\nUnited States\n\nHosted b
@@ -1573,10 +1504,25 @@ ORGANIZER;CN="Automattic Events":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NYC AI Builder Nights: Pizza & Prompts
+DTSTART:20261210T223000Z
+DTEND:20261211T013000Z
+DTSTAMP:20261204T073045Z
+UID:evt-wD1vycEtCZC1L5y@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/lww8gmtp\n\nAd
+ dress:\nFabrik NYC\nNew York\, NY\nUnited States\n\nHosted by Benjamin Aro
+ nov & 4 others
+GEO:40.7227318;-74.0072435
+LOCATION:Fabrik NYC\, 12-16 Vestry St 4th Floor\, New York\, NY 10013\, US
+ A
+ORGANIZER;CN="Benjamin Aronov":MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Daytona AI Builders - NYC\, December 2026
 DTSTART:20261210T223000Z
 DTEND:20261211T010000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-psxu4KI1iVAfyey@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ai-builders-ny
  c-dec\n\nAddress:\nCheck event page for more details.\n\nHosted by Daytona
@@ -1591,7 +1537,7 @@ SUMMARY:The AI Briefing by Startup Grind: Getting AI Through Legal & Risk
  Review
 DTSTART:20261211T150000Z
 DTEND:20261211T170000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-U3w3e1RtBfbw9MN@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/g6srsb8f\n\nAd
  dress:\nCivic Hall\nNew York\, NY\nUnited States\n\nHosted by Joshua Ness
@@ -1604,7 +1550,7 @@ BEGIN:VEVENT
 SUMMARY:Merry Shipmas · New York
 DTSTART:20261214T230000Z
 DTEND:20261215T020000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-3gzuKFNCH0KcOrV@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/9t2p2jjs\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by NERDCONF &
@@ -1619,7 +1565,7 @@ SUMMARY:Finance Transformation Breakfast Panel with Rillet and Citrin Coop
  erman
 DTSTART:20261215T133000Z
 DTEND:20261215T150000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-oY91J7TMPGdSzJu@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rillet-uosb\n
  \nAddress:\nCitrin Cooperman\nNew York\, NY\nUnited States\n\nHosted by Lu
@@ -1634,7 +1580,7 @@ BEGIN:VEVENT
 SUMMARY:Ditch the Deck NYC: AI Show Not Tell
 DTSTART:20261215T223000Z
 DTEND:20261216T003000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-aAjacC7XODV4CFo@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rjy203mw\n\nAd
  dress:\nGunderson Dettmer\nNew York\, NY\nUnited States\n\nHosted by Bella
@@ -1645,26 +1591,11 @@ ORGANIZER;CN="Bella Pivo":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NYC AI Builder Nights: Pizza & Prompts
-DTSTART:20261215T223000Z
-DTEND:20261216T013000Z
-DTSTAMP:20261203T061323Z
-UID:evt-wD1vycEtCZC1L5y@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/lww8gmtp\n\nAd
- dress:\nFabrik NYC\nNew York\, NY\nUnited States\n\nHosted by Benjamin Aro
- nov & 4 others
-GEO:40.7227318;-74.0072435
-LOCATION:Fabrik NYC\, 12-16 Vestry St 4th Floor\, New York\, NY 10013\, US
- A
-ORGANIZER;CN="Benjamin Aronov":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AI CIRCLE X EPAM | Signal & Noise: Downtown NYC Gallery Night for 
  AI Researchers
 DTSTART:20261215T230000Z
 DTEND:20261216T030000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-k2CWHXZId3Bor5E@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ai-u3on\n\nAdd
  ress:\nCheck event page for more details.\n\nHosted by Gabrielle Halady & 
@@ -1678,7 +1609,7 @@ BEGIN:VEVENT
 SUMMARY:RL Meetup- NYC
 DTSTART:20261216T223000Z
 DTEND:20261217T010000Z
-DTSTAMP:20261203T061323Z
+DTSTAMP:20261204T073045Z
 UID:evt-WS3G1bCJj2bwA7L@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/anyscale-zykf
  \n\nAddress:\nCheck event page for more details.\n\nHosted by Colette Tay 
@@ -1689,39 +1620,11 @@ ORGANIZER;CN="Colette Tay":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Enabling Frontier Models to learn from Open Ended\, Long Horizon W
- ork
-DTSTART:20261203T200000Z
-DTEND:20261203T210000Z
-DTSTAMP:20261203T061324Z
-UID:evt-JYSAOLixxa9j74p@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/9t33szn5\n\nHo
- sted by Manifold Research
-LOCATION:https://luma.com/event/evt-JYSAOLixxa9j74p
-ORGANIZER;CN="Manifold Research":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Agentic tools & evals night with Alpic + Apify
-DTSTART:20261204T013000Z
-DTEND:20261204T050000Z
-DTSTAMP:20261203T061324Z
-UID:evt-TDRhonQTJjE1v4Z@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/agentic-tools-
- and-evals-night\n\nAddress:\nEuropean Startup Embassy\nSan Francisco\, CA
- \nUnited States\n\nHosted by Apify & 3 others
-GEO:37.7819145;-122.39486069999998
-LOCATION:European Startup Embassy\, 461 Bryant St\, San Francisco\, CA 941
- 07\, USA
-ORGANIZER;CN=Apify:MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Gravitational Ventures + First Citizens Lunch for Tech Leaders\, F
  ounders\, and Investors
 DTSTART:20261207T203000Z
 DTEND:20261207T220000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073046Z
 UID:evt-YuP6kS2Sr9MkHuo@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/di4skd6o\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Yujian Tang & Joaq
@@ -1735,7 +1638,7 @@ BEGIN:VEVENT
 SUMMARY:Codex Community Meetup — Build Stuff Which Matters
 DTSTART:20261211T020000Z
 DTEND:20261211T040000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073046Z
 UID:evt-1BZLJCk01BAvXN5@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/moifqrhg\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Aman Goyal & Yujia
@@ -1749,7 +1652,7 @@ BEGIN:VEVENT
 SUMMARY:Agents in 2027 and Beyond
 DTSTART:20261214T173000Z
 DTEND:20261215T030000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073046Z
 UID:evt-5vvsaf6P0RyRwB3@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/abzyfbxm\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Yujian Tang
@@ -1762,7 +1665,7 @@ BEGIN:VEVENT
 SUMMARY:AI Meets Private Markets
 DTSTART:20270115T013000Z
 DTEND:20270115T040000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073046Z
 UID:evt-Dr4gMXUdAMlX4cX@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ai-meets-priva
  te-markets-sf-2026\n\nAddress:\nCheck event page for more details.\n\nHost
@@ -1776,7 +1679,7 @@ BEGIN:VEVENT
 SUMMARY:Open Source AI Day
 DTSTART:20270226T173000Z
 DTEND:20270227T033000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073046Z
 UID:evt-GvTH2EU7XAVbtwa@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/open-source-ai
  -day\n\nAddress:\nCheck event page for more details.\n\nHosted by Yujian T
@@ -1789,7 +1692,7 @@ BEGIN:VEVENT
 SUMMARY:AI Healthcare Conference: From Intelligence to Impact
 DTSTART:20270318T160000Z
 DTEND:20270320T040000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073046Z
 UID:evt-TxJRT92mMIKWEh0@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/8zthwjhz\n\nAd
  dress:\nThe Stanford Faculty Club\nStanford\, CA\nUnited States\n\nHosted 
@@ -1804,7 +1707,7 @@ BEGIN:VEVENT
 SUMMARY:Seattle Startup Summit (2027)
 DTSTART:20270507T150000Z
 DTEND:20270508T030000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073046Z
 UID:evt-8EOPI8Af0pksrw3@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/seattle-startu
  p-summit\n\nAddress:\nCheck event page for more details.\n\nHosted by Yuji
@@ -1814,25 +1717,10 @@ ORGANIZER;CN="Yujian Tang":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NYCFC Founders Dinner with Rho: 2nd Edition
-DTSTART:20261204T000000Z
-DTEND:20261204T020000Z
-DTSTAMP:20261203T061324Z
-UID:evt-AgJLIK2JAsayLcp@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/ohgvwfbx\n\nAd
- dress:\nFushimi Times Square\nNew York\, NY\nUnited States\n\nHosted by Aa
- kash Shah (NYC Founders Club)\, Pilar Pheffer & Drew Parten
-GEO:40.7584564;-73.9900329
-LOCATION:Fushimi Times Square\, 311 W 43rd St\, New York\, NY 10036\, USA
-ORGANIZER;CN="Aakash Shah (NYC Founders Club)":MAILTO:calendar-invite@lu.m
- a
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Grit Capital × Rho Holiday Founder Dinner
 DTSTART:20261205T023000Z
 DTEND:20261205T043000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073047Z
 UID:evt-YCQv1UiChOC31rj@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rhoevents-x6k8
  \n\nAddress:\nPorta Via Pacific Palisades\nLos Angeles\, CA\nUnited States
@@ -1847,7 +1735,7 @@ BEGIN:VEVENT
 SUMMARY:BAM Ventures x Rho Founder & Investor Dinner
 DTSTART:20261208T031500Z
 DTEND:20261208T051500Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073047Z
 UID:evt-9ULpYBuwgpyY153@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rhoevents-3v3i
  \n\nAddress:\nCheck event page for more details.\n\nHosted by Rich Simmerm
@@ -1861,7 +1749,7 @@ BEGIN:VEVENT
 SUMMARY:LA’s Hard Tech Renaissance: Maven x Rho Founder Dinner
 DTSTART:20261209T023000Z
 DTEND:20261209T043000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073047Z
 UID:evt-WdydZAeDMWhONRM@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rhoevents-vgd7
  \n\nAddress:\nFlorence Osteria & Piano Bar\nWest Hollywood\, CA\nUnited St
@@ -1873,10 +1761,24 @@ ORGANIZER;CN="Rich Simmerman":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Agent Swarm Dinner @ Afore
+DTSTART:20261216T023000Z
+DTEND:20261216T043000Z
+DTSTAMP:20261204T073047Z
+UID:evt-Sdg1hodwBRr8GYE@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/qd1jc0an\n\nAd
+ dress:\n680 2nd St\nSan Francisco\, CA\nUnited States\n\nHosted by Keren D
+ uque & Yulia U
+GEO:37.7806831;-122.3913735
+LOCATION:680 2nd St\, San Francisco\, CA 94107\, USA
+ORGANIZER;CN="Keren Duque":MAILTO:calendar-invite@lu.ma
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:NY(SKI): Founder & Friends Ski Retreat (Volume 3)
 DTSTART:20270201T113000Z
 DTEND:20270202T023000Z
-DTSTAMP:20261203T061324Z
+DTSTAMP:20261204T073047Z
 UID:evt-MigufGUVXmKXL49@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyski3\n\nAddr
  ess:\nCheck event page for more details.\n\nHosted by Adam Alpert\, Michae
@@ -1890,7 +1792,7 @@ BEGIN:VEVENT
 SUMMARY:Beyond Words: Building Voice AI People Can Trust
 DTSTART:20261209T010000Z
 DTEND:20261209T030000Z
-DTSTAMP:20261203T061325Z
+DTSTAMP:20261204T073047Z
 UID:evt-1EoYY7YNEmGWOMN@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/0haja86q\n\nAd
  dress:\nTesla San Francisco - Van Ness\nSan Francisco\, CA\nUnited States
@@ -1905,7 +1807,7 @@ BEGIN:VEVENT
 SUMMARY:The Future of AI Infrastructure
 DTSTART:20261207T230000Z
 DTEND:20261208T010000Z
-DTSTAMP:20261203T061325Z
+DTSTAMP:20261204T073047Z
 UID:evt-v8tzhKA7v2jhBT7@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/gzudtj1k\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Crazy Startup Guy 
@@ -1919,7 +1821,7 @@ BEGIN:VEVENT
 SUMMARY:The Startup Pitch: Demo Showcase by Startup Grind
 DTSTART:20261217T223000Z
 DTEND:20261218T003000Z
-DTSTAMP:20261203T061325Z
+DTSTAMP:20261204T073047Z
 UID:evt-k4DeVbSgpzakDfW@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/jgqtguo8\n\nAd
  dress:\nCivic Hall\nNew York\, NY\nUnited States\n\nHosted by Joshua Ness
@@ -1932,7 +1834,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Tech Happy Hour by Startup Grind
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
-DTSTAMP:20261203T061325Z
+DTSTAMP:20261204T073047Z
 UID:evt-wFmKvFqBWU62SNO@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rae1x2o6\n\nAd
  dress:\nTime Out Market Union Square\nNew York\, New York\nUnited States\n
@@ -1947,7 +1849,7 @@ BEGIN:VEVENT
 SUMMARY:Consciousness\, Neuroscience\, Philosophy & AGI Happy Hour
 DTSTART:20261211T010000Z
 DTEND:20261211T030000Z
-DTSTAMP:20261203T061325Z
+DTSTAMP:20261204T073048Z
 UID:evt-oOJkIEs30iFdWQ3@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/3zll9uc1\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Ken Morimoto\, Gre
@@ -1961,7 +1863,7 @@ BEGIN:VEVENT
 SUMMARY:Quantum Computing Leaders\, Founders & Investors Happy Hour
 DTSTART:20261212T010000Z
 DTEND:20261212T030000Z
-DTSTAMP:20261203T061325Z
+DTSTAMP:20261204T073048Z
 UID:evt-EIY84nBy2xlB455@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/39kj9f1u\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Ken Morimoto & Gre
@@ -1975,7 +1877,7 @@ BEGIN:VEVENT
 SUMMARY:AI Circle x EPAM | NeurIPS Download Happy Hour + Private Dinner
 DTSTART:20261215T230000Z
 DTEND:20261216T030000Z
-DTSTAMP:20261203T061325Z
+DTSTAMP:20261204T073048Z
 UID:evt-tnfEUCCCrkOezVf@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ai-kwvs\n\nAdd
  ress:\nCheck event page for more details.\n\nHosted by Gabrielle Halady & 
@@ -1986,24 +1888,10 @@ ORGANIZER;CN="Gabrielle Halady":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:NYC LC Tech Meet
-DTSTART:20261203T230000Z
-DTEND:20261204T000000Z
-DTSTAMP:20261203T061326Z
-UID:evt-otNCJSCXHyqZx0P@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/uojw4ht4\n\nAd
- dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Cleopatra 
- J
-GEO:40.7152269;-73.9467208
-LOCATION:Fractal Tech\, 111 Conselyea St Fl 2\, Brooklyn\, NY 11211\, USA
-ORGANIZER;CN="Cleopatra J":MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Private Event
 DTSTART:20261205T150000Z
 DTEND:20261205T200000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-EXw0xVRfFfyccVT@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-suvs\n\nAd
  dress:\nFractal Tech\, 111 Conselyea St Fl 2\, Brooklyn\, NY 11211\, USA\n
@@ -2016,7 +1904,7 @@ BEGIN:VEVENT
 SUMMARY:fractal brunch
 DTSTART:20261206T160000Z
 DTEND:20261206T190000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-y2K5hU10kWTbsbY@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/nyc-tech
 GEO:40.7152269;-73.9467208
@@ -2028,7 +1916,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #51
 DTSTART:20261206T193000Z
 DTEND:20261206T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-hUoSFba7Nio6GBf@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/j9qfr43w\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2042,7 +1930,7 @@ BEGIN:VEVENT
 SUMMARY:Video & Film Creators IRL (S2E9)
 DTSTART:20261207T230000Z
 DTEND:20261208T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-aHGDAFhFOcbuIV4@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/nyc-tech
 GEO:40.7152269;-73.9467208
@@ -2051,23 +1939,23 @@ ORGANIZER;CN=Joe:MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚡ Fractal Weekly Demo Party #15 ⚡
+SUMMARY:Fractal Town Hall
 DTSTART:20261209T233000Z
 DTEND:20261210T020000Z
-DTSTAMP:20261203T061326Z
-UID:evt-rEDndFDjOITQcl6@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-5xqm\n\nAd
- dress:\nFractal Tech\, 111 Conselyea St Fl 2\, Brooklyn\, NY 11211\, USA\n
- \nHosted by Liam Duffy
-LOCATION:Fractal Tech\, 111 Conselyea St Fl 2\, Brooklyn\, NY 11211\, USA
-ORGANIZER;CN="Liam Duffy":MAILTO:calendar-invite@lu.ma
+DTSTAMP:20261204T073048Z
+UID:evt-f0wFAHFDI3FyRkt@events.lu.ma
+DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-l8l3\n\nAd
+ dress:\nFractal NYC\, 111 Conselyea St\, Floor 2\, Brooklyn\, NY 11211\n\n
+ Hosted by Fractal NYC\, Tyler Alterman & Liam Duffy
+LOCATION:Fractal NYC\, 111 Conselyea St\, Floor 2\, Brooklyn\, NY 11211
+ORGANIZER;CN="Fractal NYC":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zed's Party Machine
 DTSTART:20261210T230000Z
 DTEND:20261211T003000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-PD6ey9af615bKxO@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/jg049g48\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Cole & Fra
@@ -2081,7 +1969,7 @@ BEGIN:VEVENT
 SUMMARY:Private Event
 DTSTART:20261212T150000Z
 DTEND:20261212T200000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-hKA4TL2G4uvEuII@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-zam6\n\nAd
  dress:\nFractal Tech\, 111 Conselyea St Fl 2\, Brooklyn\, NY 11211\, USA\n
@@ -2094,7 +1982,7 @@ BEGIN:VEVENT
 SUMMARY:fractal brunch
 DTSTART:20261213T160000Z
 DTEND:20261213T190000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-GUMossD9HTxHgsg@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/nyc-tech
 GEO:40.7152269;-73.9467208
@@ -2106,7 +1994,7 @@ BEGIN:VEVENT
 SUMMARY:Code & Coffee 90
 DTSTART:20261213T190000Z
 DTEND:20261213T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-5tUSuQ4b4Ks9CiZ@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/nyc-tech
 GEO:40.7152269;-73.9467208
@@ -2118,7 +2006,7 @@ BEGIN:VEVENT
 SUMMARY:Video & Film Creators IRL (S2E10)
 DTSTART:20261214T230000Z
 DTEND:20261215T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-5We9N8HhdWjCLOW@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/nyc-tech
 GEO:40.7152269;-73.9467208
@@ -2130,7 +2018,7 @@ BEGIN:VEVENT
 SUMMARY:⚡ Fractal Weekly Demo Party #16 ⚡
 DTSTART:20261216T233000Z
 DTEND:20261217T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-GoAiszHm7H3N0y9@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-mde6\n\nAd
  dress:\nFractal Tech\, 111 Conselyea St Fl 2\, Brooklyn\, NY 11211\, USA\n
@@ -2144,7 +2032,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.2 - Borges: The limi
  ts of knowledge\, the joy of strangeness
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-GtBUiIBzkcCpkvt@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/uixma227\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2158,7 +2046,7 @@ BEGIN:VEVENT
 SUMMARY:Data Salon: Agents and Stakeholders
 DTSTART:20261217T233000Z
 DTEND:20261218T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-qSn5m71TpAjtGN5@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/w1r41e2v\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Akpanoluo 
@@ -2173,7 +2061,7 @@ BEGIN:VEVENT
 SUMMARY:Private Event
 DTSTART:20261219T150000Z
 DTEND:20261219T200000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-HcA8uhueUbR7Azs@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-b1h7\n\nAd
  dress:\nFractal Tech\, 111 Conselyea St Fl 2\, Brooklyn\, NY 11211\, USA\n
@@ -2186,7 +2074,7 @@ BEGIN:VEVENT
 SUMMARY:Jhana NYC Meditation
 DTSTART:20261220T190000Z
 DTEND:20261220T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-N8FB5Cd7Vd4SLnu@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/bvped79n\n\nAd
  dress:\n111 Conselyea St\nThe Lounge\nBrooklyn\, NY\nUnited States\n\nHost
@@ -2200,7 +2088,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #52
 DTSTART:20261220T193000Z
 DTEND:20261220T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-JiSob3V5GuLGmS4@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/zqxcxzm7\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2214,7 +2102,7 @@ BEGIN:VEVENT
 SUMMARY:Video & Film Creators IRL (S2E11)
 DTSTART:20261221T230000Z
 DTEND:20261222T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-CXTnifC6k2FQJLB@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/nyc-tech
 GEO:40.7152269;-73.9467208
@@ -2226,7 +2114,7 @@ BEGIN:VEVENT
 SUMMARY:Video & Film Creators IRL (S2E12)
 DTSTART:20261228T230000Z
 DTEND:20261229T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-CMbF1eNpqgqd8Z6@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/nyc-tech
 GEO:40.7152269;-73.9467208
@@ -2239,7 +2127,7 @@ SUMMARY:Context Engineering Guild of New York City: December/January Editi
  on
 DTSTART:20270103T190000Z
 DTEND:20270103T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-RKcji0pQDk6RNWF@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/h3llg1jp\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Atin Woodard
@@ -2253,7 +2141,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.3 - Wilde: A cry fro
  m the depths\, a fire from the sky
 DTSTART:20270107T000000Z
 DTEND:20270107T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-fEpoCNfFb7OoYwG@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/pno7z01m\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2267,7 +2155,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of Political Parties
 DTSTART:20270109T160000Z
 DTEND:20270109T180000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-yGPETvREAdZDToK@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/maximum-lqgu\n
  \nAddress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel
@@ -2281,7 +2169,7 @@ BEGIN:VEVENT
 SUMMARY:Winter 2027 Orientation
 DTSTART:20270109T233000Z
 DTEND:20270110T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-7VmF66EfKebcf8w@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/95r8k0hl\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2295,7 +2183,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #53
 DTSTART:20270110T190000Z
 DTEND:20270110T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-0ZlCJV43rjmkFFm@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ckilrxpt\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2309,7 +2197,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270111T233000Z
 DTEND:20270112T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-zh5ZqVNzI8Zq1h8@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-u92s\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2324,7 +2212,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270112T233000Z
 DTEND:20270113T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-qiqSoP5quAviuaI@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/nyc-rdm2\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2338,7 +2226,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of Political Parties
 DTSTART:20270116T160000Z
 DTEND:20270116T180000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-VWkLEervnLjo31y@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ib953p46\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2352,7 +2240,7 @@ BEGIN:VEVENT
 SUMMARY:Jhana NYC Meditation
 DTSTART:20270117T190000Z
 DTEND:20270117T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-vdv2SFDmvdeBg2o@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/k1y58gma\n\nAd
  dress:\n111 Conselyea St\nThe Lounge\nBrooklyn\, NY\nUnited States\n\nHost
@@ -2366,7 +2254,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270118T233000Z
 DTEND:20270119T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-tc3FDw1ihSj4eBW@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/xvwe7e9w\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2381,7 +2269,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270119T233000Z
 DTEND:20270120T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-Q6zcUcrZ8zD10md@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/f8m0bqhk\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2396,7 +2284,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.4 - Kierkegaard: The
   leap
 DTSTART:20270121T000000Z
 DTEND:20270121T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-XdsrsDcwR8C0RzM@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/3njxzznr\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2410,7 +2298,7 @@ BEGIN:VEVENT
 SUMMARY:Data Salon\, January 2027
 DTSTART:20270121T233000Z
 DTEND:20270122T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-UyvqpuvzN6mEzZi@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ixm3kouw\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Akpanoluo 
@@ -2425,7 +2313,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of Political Parties
 DTSTART:20270123T160000Z
 DTEND:20270123T180000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-Tc4JoI2IFvEB7ym@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/7anfd665\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2439,7 +2327,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #54
 DTSTART:20270124T190000Z
 DTEND:20270124T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-o0LDDbzaaOc7fXA@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/duqzrec6\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2453,7 +2341,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270125T233000Z
 DTEND:20270126T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-M1Pvq4nUp28dQv8@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/8xfr4rvn\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2468,7 +2356,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270126T233000Z
 DTEND:20270127T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-tnHOdZ6QnnaoeWP@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/1mz2k7kl\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2482,7 +2370,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of Political Parties
 DTSTART:20270130T160000Z
 DTEND:20270130T180000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-OfmgL47kgZdMRSQ@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ouv2t14o\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2496,7 +2384,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270201T233000Z
 DTEND:20270202T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-15S2sKj0j7RZidI@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/h2g6mx2b\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2511,7 +2399,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270202T233000Z
 DTEND:20270203T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-k8WMUR2m6138SUI@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/x4u30c90\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2526,7 +2414,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.5 - Kafka: Wrestling
   with the incomprehensible
 DTSTART:20270204T000000Z
 DTEND:20270204T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-PT283xAiRUFCZhw@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/dubd280y\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2540,7 +2428,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #55
 DTSTART:20270207T190000Z
 DTEND:20270207T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-US0BuzP4nRuTRXM@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/whxwt38x\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2554,7 +2442,7 @@ BEGIN:VEVENT
 SUMMARY:Jhana NYC Meditation
 DTSTART:20270207T190000Z
 DTEND:20270207T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-zEbjyyTQnhNY57H@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/3sj5f4km\n\nAd
  dress:\n111 Conselyea St\nThe Lounge\nBrooklyn\, NY\nUnited States\n\nHost
@@ -2568,7 +2456,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270208T233000Z
 DTEND:20270209T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-vGRmAzysVC3Pk5Z@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/se3hmss1\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2583,7 +2471,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270209T233000Z
 DTEND:20270210T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-KUcNWUjlTkpKalO@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/0bc6hhn3\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2597,7 +2485,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270215T233000Z
 DTEND:20270216T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-F5FNEiAUuYH2KSr@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/q8vekosw\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2612,7 +2500,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270216T233000Z
 DTEND:20270217T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-IEPSTxO4cGR0dB6@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/u1blw51b\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2627,7 +2515,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.6 - Job and Weil: Su
  ffering and affliction
 DTSTART:20270218T000000Z
 DTEND:20270218T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-wo8aKhvjaF50ObH@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/hqxmpsf8\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2641,7 +2529,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #56
 DTSTART:20270221T190000Z
 DTEND:20270221T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-bzg0VzjuWTqpaeh@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/vznb8fz4\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2655,7 +2543,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270222T233000Z
 DTEND:20270223T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-60ACz9yoHEFe3JC@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rqoe7c1e\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2670,7 +2558,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270223T233000Z
 DTEND:20270224T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-DFNO5VXUaWhhYrr@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/oozjn9h4\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2684,7 +2572,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of New York
 DTSTART:20270301T233000Z
 DTEND:20270302T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-gU7pFzhQmygStCI@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/8jin3uzf\n\nAd
  dress:\nFractal Tech\nFoundations of New York Class -- Main Work Room. Onl
@@ -2699,7 +2587,7 @@ BEGIN:VEVENT
 SUMMARY:Foundations of the Liberal Arts
 DTSTART:20270302T233000Z
 DTEND:20270303T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-BUfn9HBLV3s75ax@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/z8hd3zgq\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2714,7 +2602,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.7 - Dostoevsky: Rebe
  llion and temptation
 DTSTART:20270304T000000Z
 DTEND:20270304T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-zBXSrKdCepsvzCr@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/jeei4era\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2728,7 +2616,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #57
 DTSTART:20270307T190000Z
 DTEND:20270307T230000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-3k8SJT2eHBg6uxt@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/bn41t9zc\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2742,7 +2630,7 @@ BEGIN:VEVENT
 SUMMARY:Maximum Graduation!
 DTSTART:20270313T230000Z
 DTEND:20270314T003000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-rCKESfNG2Na7AfT@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/y2mwr7y2\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Daniel Gol
@@ -2756,7 +2644,7 @@ BEGIN:VEVENT
 SUMMARY:Jhana NYC Meditation
 DTSTART:20270314T180000Z
 DTEND:20270314T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-kaBKXvSeRKAaCUA@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ex1u3vtz\n\nAd
  dress:\n111 Conselyea St\nThe Lounge\nBrooklyn\, NY\nUnited States\n\nHost
@@ -2771,7 +2659,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.8 - Milton: All the
  devils
 DTSTART:20270317T230000Z
 DTEND:20270318T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-JVdRsMBPi9yOkeP@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/m5d5mlij\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2785,7 +2673,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #58
 DTSTART:20270321T180000Z
 DTEND:20270321T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-jzKacNu16izJnvq@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/rotwu5jz\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2800,7 +2688,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.9 - Boethius: In the
   wheels of history
 DTSTART:20270331T230000Z
 DTEND:20270401T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-zuKqX3tqLehrwg6@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/3gfuvjxn\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2814,7 +2702,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #59
 DTSTART:20270404T180000Z
 DTEND:20270404T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-rm9aINcJZj6SLQl@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/9iky7z0q\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2829,7 +2717,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.10 - O'Connor and Ni
  etzsche: Misfits and supermen
 DTSTART:20270414T230000Z
 DTEND:20270415T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-3lXGUlSo3BU4eut@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/jzgkwnve\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2843,7 +2731,7 @@ BEGIN:VEVENT
 SUMMARY:SideQuest IRL #60
 DTSTART:20270418T180000Z
 DTEND:20270418T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-HL2rOI9PeBGimCd@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/1pg252ro\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Tina He & Fractal 
@@ -2858,7 +2746,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.11 - Moby-Dick 1 of
  3
 DTSTART:20270428T230000Z
 DTEND:20270429T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-ZV5tplCopkgUfOJ@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/zc466v9i\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2873,7 +2761,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.12 - Moby-Dick 2 of
  3
 DTSTART:20270512T230000Z
 DTEND:20270513T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-DCSiieI11A7E3CK@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/4vpl49wi\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2888,7 +2776,7 @@ SUMMARY:Bible-plus-classics reading group\, Session 2.13 - Moby-Dick 3 of
  3
 DTSTART:20270526T230000Z
 DTEND:20270527T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-BERG3YdwhG2GNSk@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/mxfz75wa\n\nAd
  dress:\nFractal Tech\nBrooklyn\, NY\nUnited States\n\nHosted by Stephen W 
@@ -2899,23 +2787,10 @@ ORGANIZER;CN="Stephen W":MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Verci Girls' Night
-DTSTART:20261204T000000Z
-DTEND:20261204T030000Z
-DTSTAMP:20261203T061326Z
-UID:evt-WWnYOwxJCxDtel8@events.lu.ma
-DESCRIPTION:Get up-to-date information at: https://luma.com/verci-0b16\n\n
- Address:\nVerci Flatiron\nNew York\, NY\nUnited States\n\nHosted by Verci
-GEO:40.7387844;-73.9883559
-LOCATION:Verci Flatiron\, 45 E 20th St\, New York\, NY 10003\, USA
-ORGANIZER;CN=Verci:MAILTO:calendar-invite@lu.ma
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Verci World Cup
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-GucPiMkwoZK7YIt@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/cacu6rt2\n\nAd
  dress:\nthe Ground\nNew York\, NY\nUnited States\n\nHosted by Verci
@@ -2928,7 +2803,7 @@ BEGIN:VEVENT
 SUMMARY:Cookie Cafe
 DTSTART:20261207T160000Z
 DTEND:20261207T200000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-325zsfIv4dNjFpt@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/jdf97zzr\n\nAd
  dress:\nVerci Flatiron\nNew York\, NY\nUnited States\n\nHosted by Verci
@@ -2941,7 +2816,7 @@ BEGIN:VEVENT
 SUMMARY:Verci Movie Club
 DTSTART:20261208T230000Z
 DTEND:20261209T010000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-znUCgfRUky7Fpit@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/qjbm5kiz\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Verci
@@ -2954,7 +2829,7 @@ BEGIN:VEVENT
 SUMMARY:Stripe x ElevenLabs Daytime Café at Verci (EOY Edition!)
 DTSTART:20261209T153000Z
 DTEND:20261209T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-Hk2wN6XwKe3N7D1@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/wfeslrgy\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Verci
@@ -2967,7 +2842,7 @@ BEGIN:VEVENT
 SUMMARY:Startup Partnerships Dinner w/ Verci\, Pearl Talent\, and Harmonic
 DTSTART:20261210T000000Z
 DTEND:20261210T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-qYBhJ2AW7hZquaD@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/te7qwu0g\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Verci\, Sophie Kan
@@ -2978,10 +2853,10 @@ ORGANIZER;CN=Verci:MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Verci x Reunion Bathing Club
+SUMMARY:Verci x Reunion Bathing (@ Bathhouse)
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-4cDQWJzjBfDoOt7@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/au0z3iwd\n\nAd
  dress:\nBathhouse Flatiron\nNew York\, NY\nUnited States\n\nHosted by Verc
@@ -2995,7 +2870,7 @@ BEGIN:VEVENT
 SUMMARY:Female Founder Perfume Workshop w/ Verci
 DTSTART:20261211T230000Z
 DTEND:20261212T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-XAeF7cIbxjp8AgM@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/ns936r1x\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by Verci
@@ -3008,7 +2883,7 @@ BEGIN:VEVENT
 SUMMARY:Verci Holiday Party
 DTSTART:20261212T020000Z
 DTEND:20261212T063000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-CSm6LWvcpcjC9L4@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/i8gunsil\n\nAd
  dress:\nVerci Flatiron\nNew York\, NY\nUnited States\n\nHosted by Verci
@@ -3018,10 +2893,10 @@ ORGANIZER;CN=Verci:MAILTO:calendar-invite@lu.ma
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pass the Spark: Torras NY Launch Event
+SUMMARY:Pass the Spark: TORRAS NY Launch Event
 DTSTART:20261212T180000Z
 DTEND:20261212T220000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-wWVq9Pdnd0Ga5SE@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/verci-atu2\n\n
  Address:\nVerci Flatiron\nNew York\, NY\nUnited States\n\nHosted by Verci
@@ -3035,7 +2910,7 @@ BEGIN:VEVENT
 SUMMARY:EOY Reflections Salon & Café
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-CIEVYvTyKQOHyqM@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/verci
 LOCATION:https://partiful.com/e/l6sOojSIZLWQuX4Tel82
@@ -3046,7 +2921,7 @@ BEGIN:VEVENT
 SUMMARY:VERCI Laptop Spa
 DTSTART:20261214T160000Z
 DTEND:20261214T180000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-jD4iifRv3Q5p2D0@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/bq1wgg5j\n\nAd
  dress:\nVerci Flatiron\nNew York\, NY\nUnited States\n\nHosted by Verci
@@ -3059,7 +2934,7 @@ BEGIN:VEVENT
 SUMMARY:Book Club: The Beauty of the Husband
 DTSTART:20261215T000000Z
 DTEND:20261215T013000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-EDDtxw7lDBHIaQy@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/jeexm22a\n\nAd
  dress:\nVerci Flatiron\nNew York\, NY\nUnited States\n\nHosted by Hazel & 
@@ -3073,7 +2948,7 @@ BEGIN:VEVENT
 SUMMARY:BUILD YOUR OWN SPEAKERS
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:calev-rBRGKN3MetWh9xY@events.lu.ma
 DESCRIPTION:Find more information on https://luma.com/verci
 LOCATION:https://posh.vip/e/build-your-own-speakers-hosted-by-conner-and-g
@@ -3085,7 +2960,7 @@ BEGIN:VEVENT
 SUMMARY:Into the Mountains: Verci Catskills Retreat
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270208
-DTSTAMP:20261203T061326Z
+DTSTAMP:20261204T073048Z
 UID:evt-heXdKOiCCwHswGd@events.lu.ma
 DESCRIPTION:Get up-to-date information at: https://luma.com/fumi0w20\n\nAd
  dress:\nCatskill Mountains\nUlster County\, New York\nUnited States\n\nHos
@@ -3097,20 +2972,20 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Events at Verci
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:0a593cf7-c077-43d1-a025-101b50830730@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:7ae19439-0109-4a38-b02c-2d6b253c20a9@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://www.verci.com/cart
 STATUS:CONFIRMED
 URL:https://www.verci.com/cart
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:EVENTS
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:c2e86ce7-0077-4349-8cb2-d280299ef1ce@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:1583a278-00ee-4df2-8ba1-6e7cb1c3837c@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://www.verci.com/events
 STATUS:CONFIRMED
 URL:https://www.verci.com/events
@@ -3118,10 +2993,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:We host events that explore the latest frontiers of technology\, a
  rt\, politics\, and science.
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:a7bab77b-e89c-4af0-af2a-6b1509eda3e2@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:76c5d1bd-2ec2-44ac-930c-5b132f85a28f@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://www.betaworks.com/event/how-to-be-great-at
  -content-a-workshop-for-founders
 STATUS:CONFIRMED
@@ -3130,10 +3005,10 @@ URL:https://www.betaworks.com/event/how-to-be-great-at-content-a-workshop-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:In Person
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:3a09b9eb-89ec-4fad-8166-3af669535f9f@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:557b44bf-db8a-4195-9cf7-c244ab501279@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://www.betaworks.com/event/how-to-be-great-at
  -content-a-workshop-for-founders
 STATUS:CONFIRMED
@@ -3142,30 +3017,30 @@ URL:https://www.betaworks.com/event/how-to-be-great-at-content-a-workshop-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:How to Be Great at Content. | A Workshop for Founders
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:a792ab4e-44ec-4caa-bfd3-666e299be902@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:3ba50dc8-531a-402c-9089-a7e1da921c8a@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://www.betaworks.com/events
 STATUS:CONFIRMED
 URL:https://www.betaworks.com/events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Synapse F26: Demo Day
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:06d35376-919d-49c4-ba73-1313ad7b6095@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:8e1e3011-df2b-40ca-a7a9-54f3049d7537@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://www.betaworks.com/events
 STATUS:CONFIRMED
 URL:https://www.betaworks.com/events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Public Event
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:5a56294d-b3b9-409e-b51c-4ebb67d7d5bb@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:a7605d53-9e9d-425c-b320-769e7d30a38a@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://www.betaworks.com/event/how-to-be-great-at
  -content-a-workshop-for-founders
 STATUS:CONFIRMED
@@ -3174,10 +3049,10 @@ URL:https://www.betaworks.com/event/how-to-be-great-at-content-a-workshop-
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Browse Library
-DTSTART:20261203T061319Z
-DTSTAMP:20261203T061319Z
-UID:417afa24-d172-4ff2-b95c-d7ddd6498709@event-aggregator
-CREATED:20261203T061319Z
+DTSTART:20261204T073040Z
+DTSTAMP:20261204T073040Z
+UID:41d89fa6-a227-4f53-8893-12591b58fc19@event-aggregator
+CREATED:20261204T073040Z
 DESCRIPTION:\n\nSource: https://vimeo.com/betaworks
 STATUS:CONFIRMED
 URL:https://vimeo.com/betaworks
